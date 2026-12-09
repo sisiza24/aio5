@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "7b162cebfab42575",
+    "type": "split",
+    "children": [
+      {
+        "id": "ca7056ef20641ba5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2ac99723d05f29b8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_git/0-1_Git 기본 명령과 첫 Push.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "0-1_Git 기본 명령과 첫 Push"
+            }
+          },
+          {
+            "id": "2b2f86e8657ba3fb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "0_가상환경 구축.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "0_가상환경 구축"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6a92a08e99d95ae0",
+    "type": "split",
+    "children": [
+      {
+        "id": "9eef92dc9c014e03",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0a17a6b40d6228ca",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "d507661524a896b3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "627ef8027650aa20",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "eb5f1ae66fefbdd5",
+    "type": "split",
+    "children": [
+      {
+        "id": "1891336fc14c2e55",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "43ea81549b940937",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "0_가상환경 구축.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "백링크"
+            }
+          },
+          {
+            "id": "f3dc9b7b5258390b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "0_가상환경 구축.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "나가는 링크"
+            }
+          },
+          {
+            "id": "3bb0139cecba0b1d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "7ec3b592d87d7030",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "e63a35562f4587c4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "0_가상환경 구축.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "개요"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false
+    }
+  },
+  "active": "2ac99723d05f29b8",
+  "lastOpenFiles": [
+    "00_git/0-0_Git 설치와 GitHub 계정 준비.md",
+    "00_git/0-1_Git 기본 명령과 첫 Push.md",
+    "14_fastapi/0_가상환경 구축.md",
+    "14_fastapi/1_첫 API 서버 만들기.md",
+    "00_git/3_기능 브랜치와 Pull Request 협업.md",
+    "00_git/2_작업자 A·B의 Fetch·Merge와 충돌 해결.md",
+    "00_git/1_GitHub 웹과 로컬의 Merge 충돌 해결.md",
+    "1_첫 API 서버 만들기.md",
+    "file:C:/Users/Playdata/Downloads/1_첫 API 서버 만들기.md",
+    "무제",
+    "0_가상환경 구축.md"
+  ]
+}
