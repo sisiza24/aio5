@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_git/0-1_Git 기본 명령과 첫 Push.md",
+                "file": "00_git/3_기능 브랜치와 Pull Request 협업.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "0-1_Git 기본 명령과 첫 Push"
+              "title": "3_기능 브랜치와 Pull Request 협업"
             }
           },
           {
@@ -204,13 +204,14 @@
   },
   "active": "2ac99723d05f29b8",
   "lastOpenFiles": [
-    "00_git/0-0_Git 설치와 GitHub 계정 준비.md",
+    "00_git/2_작업자 A·B의 Fetch·Merge와 충돌 해결.md",
+    "00_git/3_기능 브랜치와 Pull Request 협업.md",
+    "00_git/1_GitHub 웹과 로컬의 Merge 충돌 해결.md",
     "00_git/0-1_Git 기본 명령과 첫 Push.md",
+    "00_git/0-0_Git 설치와 GitHub 계정 준비.md",
+    "0. 파이썬 환경 설정 가이드.md",
     "14_fastapi/0_가상환경 구축.md",
     "14_fastapi/1_첫 API 서버 만들기.md",
-    "00_git/3_기능 브랜치와 Pull Request 협업.md",
-    "00_git/2_작업자 A·B의 Fetch·Merge와 충돌 해결.md",
-    "00_git/1_GitHub 웹과 로컬의 Merge 충돌 해결.md",
     "1_첫 API 서버 만들기.md",
     "file:C:/Users/Playdata/Downloads/1_첫 API 서버 만들기.md",
     "무제",
