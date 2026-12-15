@@ -4,77 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "ca7056ef20641ba5",
+        "id": "ff6d3ebaf6296ee1",
         "type": "tabs",
         "children": [
           {
-            "id": "2ac99723d05f29b8",
+            "id": "c3795261f790ed52",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0. 파이썬 환경 설정 가이드.md",
+                "file": "file:C:/Users/Playdata/AppData/Local/Temp/2264f9c8-78f6-4320-bd72-578470e65061_paydate.zip.061/paydate/README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "0. 파이썬 환경 설정 가이드"
-            }
-          },
-          {
-            "id": "ae5fdc1b391b1780",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/aio5/app-dev/01-fastapi-basic/문서화-규칙.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "문서화-규칙"
-            }
-          },
-          {
-            "id": "271bf902368918a9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/aio5/app-dev/01-fastapi-basic/문서화-규칙.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "문서화-규칙"
-            }
-          },
-          {
-            "id": "fb8720c904203c96",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/aio5/app-dev/01-fastapi-basic/문서화-규칙.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "문서화-규칙"
-            }
-          },
-          {
-            "id": "2b2f86e8657ba3fb",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "새 탭"
+              "title": "README"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -241,10 +188,10 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "271bf902368918a9",
+  "active": "c3795261f790ed52",
   "lastOpenFiles": [
-    "file:C:/aio5/app-dev/01-fastapi-basic/문서화-규칙.md",
     "0. 파이썬 환경 설정 가이드.md",
+    "file:C:/aio5/app-dev/01-fastapi-basic/문서화-규칙.md",
     "14_fastapi/3-1_Google Books API 키 발급과 설정.md",
     "14_fastapi/1_첫 API 서버 만들기.md",
     "14_fastapi/4_문서화와 테스트.md",

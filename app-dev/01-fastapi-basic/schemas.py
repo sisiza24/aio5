@@ -36,8 +36,7 @@ class BookCreate(BaseModel):
                     "title": "처음 시작하는 FastAPI",
                     "author": "빌 루바노빅",
                     "year": 2024,
-                    "tags": ["파이썬", "웹 개발"],
-                    "publisher": {"name": "한빛미디어", "city": "서울"},
+                    "tags": ["python", "web"],
                 }
             ]
         }
@@ -45,6 +44,29 @@ class BookCreate(BaseModel):
 
 class BookResponse(BookCreate):
     id: int = Field(description="도서 ID", examples=[3])
+
+
+class BookUpdate(BaseModel):
+    title: str | None = Field(default=None, min_length=1, max_length=100)
+    author: str | None = Field(default=None, min_length=1, max_length=50)
+    year: int | None = Field(default=None, ge=1900, le=2100)
+    tags: list[str] | None = None
+    publisher: Publisher | None = None
+
+    @field_validator("title", "author", "year", "tags")
+    @classmethod
+    def reject_null(cls, v):
+        if v is None:
+            raise ValueError("이 필드는 null로 비울 수 없습니다")
+        return v
+
+    @field_validator("title")
+    @classmethod
+    def strip_title(cls, v: str) -> str:
+        v = v.strip()
+        if not v:
+            raise ValueError("제목은 공백일 수 없습니다")
+        return v
 
 
 class ReviewCreate(BaseModel):
@@ -71,3 +93,9 @@ class ExternalBook(BaseModel):
                                examples=[["남재윤"]])
     published_date: str = Field(default="", description="도서 출판일",
                                 examples=["2018-11-30"])
+
+class ErrorDetail(BaseModel):
+    detail: str = Field(
+        description="오류 메시지",
+        examples=["도서를 찾을 수 없습니다"]
+    )
