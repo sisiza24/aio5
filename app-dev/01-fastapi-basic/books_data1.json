@@ -1,12 +1,12 @@
 [
   {
     "id": 1,
-    "title": "파이썬 중급",
-    "author": "빌 루바노빅",
-    "year": 2024,
+    "title": "파이썬 만세_1797321680594",
+    "author": "이유",
+    "year": 1918,
     "tags": [
-      "python",
-      "web"
+      "string",
+      "string"
     ],
     "publisher": null
   },
@@ -69,6 +69,17 @@
     "tags": [
       "python",
       "web"
+    ],
+    "publisher": null
+  },
+  {
+    "id": 10,
+    "title": "파이썬 만세_1797321680594",
+    "author": "이유",
+    "year": 1918,
+    "tags": [
+      "string",
+      "string"
     ],
     "publisher": null
   }

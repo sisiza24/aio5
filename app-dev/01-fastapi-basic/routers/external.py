@@ -67,7 +67,7 @@ async def weather_raw():
 
     명시적으로 발생시키는 HTTP 오류 상태 코드는 없습니다.
     """
-    return fetch_weather(latitude, longitude)    
+    return fetch_weather()
 
 
 # 온도 조회 엔드포인트 구현
